@@ -1,0 +1,11 @@
+# CCS ve C# derleme çıktıları
+Debug/
+Release/
+bin/
+obj/
+.clangd
+.cache/
+*.pdb
+*.user
+*.suo
+.vs/
